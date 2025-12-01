@@ -3,7 +3,7 @@ EncryptDecryptFull - minimal project with integrated mapping
 This archive contains a minimal Android Studio project (app module) with the mapping embedded in Kotlin as DefaultMappings.kt.
 
 
-How to build (locally):
+How to build (locally):in india
 
 1. Open the folder in Android Studio (File -> Open... -> select this folder).
 2. Let Gradle sync and accept SDK updates if prompted.
